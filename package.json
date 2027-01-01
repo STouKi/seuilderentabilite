@@ -16,17 +16,17 @@
     "node": "24.x"
   },
   "dependencies": {
-    "@nuxt/fonts": "^1.2.0",
-    "@tailwindcss/vite": "^4.3.4",
-    "nuxt": "^4.6.4",
-    "tailwindcss": "^4.3.4",
-    "vue": "^3.5.45",
-    "vue-router": "^5.4.0"
+    "@nuxt/fonts": "^1.2.2",
+    "@tailwindcss/vite": "^4.3.5",
+    "nuxt": "^4.7.1",
+    "tailwindcss": "^4.3.5",
+    "vue": "^3.5.48",
+    "vue-router": "^5.7.7"
   },
   "devDependencies": {
     "@golar/vue": "^0.1.11",
-    "@types/bun": "^1.4.4",
+    "@types/bun": "^1.5.0",
     "golar": "^0.1.11",
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   }
 }
